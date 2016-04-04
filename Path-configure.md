@@ -1,3 +1,5 @@
+![Chrome browser backdoor](http://img15.hostingpics.net/pics/394637logoback.png)
+
 # installation script
 
 **location :** install/install.py
