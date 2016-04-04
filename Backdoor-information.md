@@ -9,7 +9,7 @@ open server/manifest.json edit :
 "name": "You name here!"
 ```
 
-#### change description
+##### change description ?
 
 open server/manifest.json edit : 
 
@@ -17,7 +17,7 @@ open server/manifest.json edit :
 "description": "Description here!"
 ```
 
-#### change icones
+##### change icones ?
 
 open server/manifest.json edit : 
 
