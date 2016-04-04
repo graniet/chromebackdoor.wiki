@@ -42,3 +42,5 @@ start module injector on :
 ``` Usage: Module.py modulename backdoorpath ```
 
 6) Good hacking ! :+1: 
+
+_You can write only in JavaScript !_
