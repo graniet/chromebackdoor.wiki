@@ -2,23 +2,9 @@
 
 # installation script
 
-**location :** install/install.py
-
 You can configure the backdoor with python script
 
-1) ```python install.py install```
-
-2) ```ChromeBackdoor > Panel url without web/?```
-
-+ ***Exemple :*** localhost:8888/taff/private/chromebackdoor-master/
-
-3) ```ChromeBackdoor > Relais dir?```
-+ ***Exemple :*** relais folder 
-
-4) Confirm all url with ```[Y/n]```
-
-5) ChromeBackdoor successfully configured!
-
+1) ```python chromebackdoor.py```
 
 # Manual configure
 
